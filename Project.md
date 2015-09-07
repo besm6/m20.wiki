@@ -1,7 +1,7 @@
 # Эмулятор ЭВМ М-20 #
 Исходные тексты можно скачать командой:
 ```
-svn checkout http://m20.googlecode.com/svn/trunk/ m20-read-only
+git clone https://github.com/sergev/m20.git
 ```
 
 ### Состояние на 29-03-2008 ###

@@ -20,6 +20,6 @@ git clone https://github.com/sergev/m20.git
   * Добавить поддержку кодировок koi8-r, cp1251 и cp866. Сейчас эмулятор будет правильно работать только на системах с локальной кодировкой Unicode utf-8.
   * Разыскать коды трансляторов [Алгол-60 для М-20](http://www.osp.ru/cw/1999/45/38679/):
     * [ТА-1м](http://www.computer-museum.ru/histsoft/ta-1m.htm) имени [Лаврова](http://www.osp.ru/cw/2004/29/78845/);
-    * [ТА-2м](http://www.computer-museum.ru/histsoft/ta-2m.htm) имени [Шуры-Буры](http://www.rustrana.ru/print.php?nid=5602);
+    * [ТА-2м](http://www.computer-museum.ru/histsoft/ta-2m.htm) имени [Шуры-Буры](https://www.computer-museum.ru/galglory/shurabur.htm);
     * Альфа имени [Ершова](http://www.computer-museum.ru/galglory/ershov1.htm).
-  * Реализовать компилятор Си, взяв за основу [cc17](http://vak.ru/doku.php/proj/pic/pic17-c-compiler).
+  * Реализовать компилятор Си, взяв за основу [cc17](https://sergev.org/pic/pic17-c-compiler).

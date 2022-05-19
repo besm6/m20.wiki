@@ -2,7 +2,7 @@ M-20 vacuum tube-based computer was designed in 1958 and became the world's cham
 
 The target of this project is a development of software emulator of M-20 computer.
 
-![http://vak.ru/lib/exe/fetch.php/proj/besm/m20.jpg](http://vak.ru/lib/exe/fetch.php/proj/besm/m20.jpg)
+![https://sergev.org/_media/besm/m20.jpg](https://sergev.org/_media/besm/m20.jpg)
 
 # Электронная вычислительная машина М-20 #
   * Главный конструктор: академик С.А.Лебедев

@@ -63,15 +63,15 @@
 | 1/32 x<sup>5</sup> - 3/4 x<sup>2</sup> - x + 4.005 = 0 |
 |:-------------------------------------------------------|
 
-Входной файл для эмулятора: [example1.m20](http://code.google.com/p/m20/source/browse/trunk/as/example1.m20).
+Входной файл для эмулятора: [example1.m20](https://github.com/besm6/m20/blob/master/as/example1.m20).
 
 Результат выполнения:
 ```
-  $ sim20 example1.m20 
+  $ sim20 example1.m20
   2.003369e+00
 ```
 
-Эта же программа, [переписанная на языке автокода](http://code.google.com/p/m20/source/browse/trunk/as/task1.s20):
+Эта же программа, [переписанная на языке автокода](https://github.com/besm6/m20/blob/master/as/task1.s20):
 ```
 х0      .вещ    2                       ; Константы
 с4      .вещ    4.005
@@ -144,10 +144,10 @@ x находится в ячейке a+3; вычисленное значени�
 | k+20      | 0 77 0000 0000 0000    | Остановка                |
 | k+21      |  . .. .... .... ....   |                          |
 
-Входной файл для эмулятора: [example2.m20](http://code.google.com/p/m20/source/browse/trunk/as/example2.m20).
+Входной файл для эмулятора: [example2.m20](https://github.com/besm6/m20/blob/master/as/example2.m20).
 
 Результат выполнения:
 ```
-  $ sim20 example2.m20 
+  $ sim20 example2.m20
   4.794255e-01
 ```

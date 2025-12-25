@@ -8,11 +8,11 @@ git clone https://github.com/sergev/m20.git
 
   * Создан ассемблер с мнемоникой, близкой к БЭСМ-6. Имеется также простой дизассемблер.
   * В эмуляторе реализованы все машинные инструкции, включая обращения к внешним устройствам.
-  * Работают [пример 1](http://code.google.com/p/m20/source/browse/trunk/as/example1.m20) и [пример 2](http://code.google.com/p/m20/source/browse/trunk/as/example2.m20), вычисляя и печатая правильные значения.
-  * Работает печать на АЦПУ: десятичные, восьмеричные числа, а также текстовая информация. В файле [as/example3.m20](http://code.google.com/p/m20/source/browse/trunk/as/example3.m20) имеется пример печати.
+  * Работают [пример 1](https://github.com/besm6/m20/blob/master/as/example1.m20) и [пример 2](https://github.com/besm6/m20/blob/master/as/example2.m20), вычисляя и печатая правильные значения.
+  * Работает печать на АЦПУ: десятичные, восьмеричные числа, а также текстовая информация. В файле [as/example3.m20](https://github.com/besm6/m20/blob/master/as/example3.m20) имеется пример печати.
   * Выполняется обмен с магнитным барабаном. Образ барабана (16 килослов) хранится в файле $HOME/.m20/drum.bin.
-  * Работает интерпретирующая система, пример вызова стандартной программы sin(x) можно посмотреть в файле [as/example4.m20](http://code.google.com/p/m20/source/browse/trunk/as/example4.m20) . Коды ИС-2 размещены в файле [as/is2.m20](http://code.google.com/p/m20/source/browse/trunk/as/is2.m20).
-  * Начата реализация библиотеки стандартных программ (в файле [as/stdprog.m20](http://code.google.com/p/m20/source/browse/trunk/as/stdprog.m20)). Пока имеется только СП-05 - вычисление sin(x). Пример вызова СП-05 расположен в файле [as/example4.m20](http://code.google.com/p/m20/source/browse/trunk/as/example4.m20).
+  * Работает интерпретирующая система, пример вызова стандартной программы sin(x) можно посмотреть в файле [as/example4.m20](https://github.com/besm6/m20/blob/master/as/example4.m20) . Коды ИС-2 размещены в файле [as/is2.m20](https://github.com/besm6/m20/blob/master/as/is2.m20).
+  * Начата реализация библиотеки стандартных программ (в файле [as/stdprog.m20](https://github.com/besm6/m20/blob/master/as/stdprog.m20)). Пока имеется только СП-05 - вычисление sin(x). Пример вызова СП-05 расположен в файле [as/example4.m20](https://github.com/besm6/m20/blob/master/as/example4.m20).
 
 ### Планы развития ###
   * Документировать формат входного файла эмулятора.
